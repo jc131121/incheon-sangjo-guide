@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/funeral-halls/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/funeral-halls/incheon-medical-center-12-hours/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/reviews/</loc><lastmod>2026-12-26T17:10:45+09:00</lastmod></url>
-  <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/reviews/hallym-two-day-cost-choices/</loc><lastmod>2026-12-26T17:27:18+09:00</lastmod></url>
+  <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/reviews/hallym-two-day-cost-choices/</loc><lastmod>2026-12-26T18:19:18+09:00</lastmod>
+    <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/hallym-building-entrance.webp</image:loc></image:image>
+    <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/hallym-dining-seating.webp</image:loc></image:image>
+    <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/hallym-reception-prep.webp</image:loc></image:image>
+    <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/lawn-burial-illustration.webp</image:loc></image:image>
+    <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/hallym-family-testimonial.webp</image:loc></image:image>
+  </url>
 </urlset>
 
