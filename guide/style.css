@@ -18,3 +18,9 @@
 .entrance .hall-shot{height:clamp(218px,71vw,430px)}
 .story .hall-shot{height:180px}
 @media(max-width:560px){.story .hall-shot{height:clamp(175px,55vw,274px)}}
+
+.guide-sections{display:flex;border-bottom:1px solid #e1e7ef;margin:18px 0 27px}
+.guide-sections a{padding:11px 18px;color:#526175;font-size:16px;font-weight:650}
+.guide-sections a[aria-current]{border-bottom:3px solid #1458d6;color:#144cc5}
+.review-guide{border-top:1px solid #e1e7ef;margin-bottom:42px}
+.review-guide h2{margin-top:28px}
