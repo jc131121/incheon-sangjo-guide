@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/funeral-halls/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/funeral-halls/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/funeral-halls/incheon-medical-center-12-hours/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/reviews/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/reviews/hallym-two-day-cost-choices/</loc><lastmod>2026-12-26T18:20:21+09:00</lastmod>
@@ -43,6 +43,11 @@
     <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/seong-incheon-sign.webp</image:loc></image:image>
     <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/seong-incheon-flowers.webp</image:loc></image:image>
     <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/seong-incheon-room.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/funeral-halls/serim-meal-order-time/</loc><lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/serim-meal-order-unit.webp</image:loc></image:image>
+    <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/serim-food-preparation-time.webp</image:loc></image:image>
+    <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/serim-meal-order-check.webp</image:loc></image:image>
   </url>
 </urlset>
 
