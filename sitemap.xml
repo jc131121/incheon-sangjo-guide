@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/funeral-halls/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/funeral-halls/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/funeral-halls/incheon-medical-center-12-hours/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/reviews/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/reviews/hallym-two-day-cost-choices/</loc><lastmod>2026-12-26T18:20:21+09:00</lastmod>
@@ -54,6 +54,11 @@
     <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/citizen-reception-seats.webp</image:loc></image:image>
     <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/citizen-departure-route.webp</image:loc></image:image>
     <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/citizen-destination-check.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/funeral-halls/incheon-st-marys-parking-tower/</loc><lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/incheon-st-marys-parking-tower.webp</image:loc></image:image>
+    <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/incheon-st-marys-parking-fee.webp</image:loc></image:image>
+    <image:image><image:loc>https://xn--220bj81ammd7tcq9ab1nca79q.kr/guide/images/incheon-st-marys-parking-check.webp</image:loc></image:image>
   </url>
 </urlset>
 
